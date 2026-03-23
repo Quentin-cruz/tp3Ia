@@ -5,3 +5,4 @@ def moyenne(liste):
 
 print(moyenne([1, 2, 3, 4, 5]))
 print(moyenne([10, 20, 30]))
+print(moyenne([]))
